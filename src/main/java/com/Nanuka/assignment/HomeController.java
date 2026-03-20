@@ -11,7 +11,6 @@ public class HomeController {
     public String index(Model model) {
 
         model.addAttribute("title", "Movie Page");
-
         model.addAttribute("movieName", "Inception");
         model.addAttribute("description", "A thief who steals corporate secrets through dream-sharing technology.");
         model.addAttribute("rating", "8.8");
